@@ -1,3 +1,17 @@
+
+<!-- ERP Solutions navbar -->
+<style>
+  .erp-nav{background:#2d77c5;padding:12px 20px;display:flex;justify-content:center;gap:32px;}
+  .erp-nav a{color:#fff;text-decoration:none;font-weight:500;}
+  .erp-nav a:hover{text-decoration:underline;}
+</style>
+<nav class="erp-nav">
+  <a href="#tjenester">Tjenester</a>
+  <a href="#omoss">Om oss</a>
+  <a href="#kontakt">Kontakt</a>
+</nav>
+<!-- /ERP Solutions navbar -->
+
 <!DOCTYPE HTML>
 <!--
 	Helios by HTML5 UP
@@ -11,8 +25,76 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
+	
+<style>
+
+:root{
+  --erp-bg:#fffaf3;
+  --erp-fg:#0b1726;
+  --erp-muted:#5a6876;
+  --erp-primary:#4a90e2;
+  --erp-primary-ink:#0d2a4a;
+  --erp-border:#e9edf2;
+}
+
+/* Base */
+html{scroll-behavior:smooth}
+body{background:var(--erp-bg);color:var(--erp-fg);font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;margin:0}
+a{color:var(--erp-primary);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{max-width:1100px;margin:0 auto;padding:0 20px}
+
+/* Navbar */
+.erp-nav{position:sticky;top:0;z-index:50;background:#ffffffcc;backdrop-filter:saturate(180%) blur(8px);border-bottom:1px solid var(--erp-border)}
+.erp-nav-inner{display:flex;align-items:center;gap:16px;height:64px}
+.erp-nav img{width:36px;height:36px;border-radius:8px;object-fit:contain}
+.erp-nav .brand{font-weight:700}
+.erp-nav .spacer{flex:1}
+.erp-nav .links a{margin-left:16px;font-weight:600;color:var(--erp-primary-ink)}
+
+/* Hero override */
+.erp-hero{display:flex;align-items:center;gap:24px;max-width:1100px;margin:24px auto;padding:20px 20px 0}
+.erp-hero img{width:84px;height:84px;border-radius:16px;object-fit:contain}
+.erp-hero h1{margin:0;font-size:38px;line-height:1.2}
+.erp-hero .tag{margin:6px 0 0;color:var(--erp-muted)}
+
+/* Sections */
+section{padding:40px 0;border-top:1px solid var(--erp-border)}
+section h2{margin:0 0 12px;font-size:28px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{border:1px solid var(--erp-border);border-radius:14px;padding:16px;background:#fff}
+.card h3{margin:0 0 6px;font-size:18px}
+.lead{font-size:18px;color:var(--erp-muted)}
+.cta-btn{display:inline-block;margin-top:12px;padding:10px 16px;border-radius:10px;border:1px solid var(--erp-primary);background:var(--erp-primary);color:#fff;font-weight:600}
+.cta-btn:hover{filter:brightness(0.96)}
+
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){
+  .grid{grid-template-columns:1fr}
+  .erp-hero{flex-direction:column;text-align:center}
+  .erp-nav .links{display:none}
+}
+
+</style>
+</head>
 	<body class="homepage is-preload">
+<!-- ERP Solutions hero/header inserted -->
+<style>
+  .erp-hero{display:flex;align-items:center;gap:24px;max-width:1100px;margin:32px auto 24px;padding:16px 20px;}
+  .erp-hero img{width:72px;height:72px;object-fit:contain;border-radius:12px;}
+  .erp-hero h1{margin:0;font-size:34px;line-height:1.2}
+  .erp-hero .tag{margin:4px 0 0;opacity:.8}
+  @media (max-width:640px){.erp-hero{flex-direction:column;text-align:center}}
+</style>
+<div class="erp-hero">
+  <img src="images/logo.png" alt="ERP Solutions logo">
+  <div>
+    <h1>ERP Solutions</h1>
+    <div class="tag">Innovation. Excellence. Empower.</div>
+  </div>
+</div>
+<!-- /ERP Solutions hero/header -->
+
 		<div id="page-wrapper">
 
 			<!-- Header -->
@@ -27,7 +109,36 @@
 							</header>
 							<footer>
 								<a href="#banner" class="button circled scrolly">Start</a>
-							</footer>
+							
+<!-- ERP Solutions sections -->
+<style>
+  section{max-width:960px;margin:64px auto;padding:0 20px;}
+  section h2{font-size:28px;margin-bottom:16px;color:#2d77c5;}
+  section p,section ul{font-size:17px;line-height:1.6}
+</style>
+
+<section id="tjenester">
+  <h2>Tjenester</h2>
+  <ul>
+    <li>Implementering og optimalisering av ERP</li>
+    <li>Integrasjoner og automasjoner</li>
+    <li>Support, drift og forvaltning</li>
+  </ul>
+</section>
+
+<section id="omoss">
+  <h2>Om oss</h2>
+  <p>ERP Solutions er et konsulentselskap som hjelper virksomheter med å bli mer effektive gjennom innovative ERP‑løsninger. 
+  Vi kombinerer erfaring, teknologi og forretningsforståelse for å skape resultater.</p>
+</section>
+
+<section id="kontakt">
+  <h2>Kontakt</h2>
+  <p>E‑post: <a href="mailto:post@erpsolutions.no">post@erpsolutions.no</a><br>
+  Telefon: +47 123 45 678</p>
+</section>
+<!-- /ERP Solutions sections -->
+</footer>
 						</div>
 
 					<!-- Nav -->
@@ -182,7 +293,36 @@
 						</p>
 						<footer>
 							<a href="#" class="button">Continue Reading</a>
-						</footer>
+						
+<!-- ERP Solutions sections -->
+<style>
+  section{max-width:960px;margin:64px auto;padding:0 20px;}
+  section h2{font-size:28px;margin-bottom:16px;color:#2d77c5;}
+  section p,section ul{font-size:17px;line-height:1.6}
+</style>
+
+<section id="tjenester">
+  <h2>Tjenester</h2>
+  <ul>
+    <li>Implementering og optimalisering av ERP</li>
+    <li>Integrasjoner og automasjoner</li>
+    <li>Support, drift og forvaltning</li>
+  </ul>
+</section>
+
+<section id="omoss">
+  <h2>Om oss</h2>
+  <p>ERP Solutions er et konsulentselskap som hjelper virksomheter med å bli mer effektive gjennom innovative ERP‑løsninger. 
+  Vi kombinerer erfaring, teknologi og forretningsforståelse for å skape resultater.</p>
+</section>
+
+<section id="kontakt">
+  <h2>Kontakt</h2>
+  <p>E‑post: <a href="mailto:post@erpsolutions.no">post@erpsolutions.no</a><br>
+  Telefon: +47 123 45 678</p>
+</section>
+<!-- /ERP Solutions sections -->
+</footer>
 					</article>
 
 				</div>
@@ -383,5 +523,54 @@
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
 
-	</body>
+	
+<!-- ERP Solutions sections -->
+<section id="tjenester">
+  <div class="container">
+    <h2>Tjenester</h2>
+    <p class="lead">Vi leverer moderne ERP‑løsninger, integrasjoner og rådgivning som gir målbar effekt.</p>
+    <div class="grid" style="margin-top:12px">
+      <div class="card">
+        <h3>Implementering & optimalisering</h3>
+        <p>Analyse, beste praksis og konfigurasjon for å få maksimal verdi av ERP‑plattformen.</p>
+      </div>
+      <div class="card">
+        <h3>Integrasjoner & automasjon</h3>
+        <p>Sømløs flyt mellom systemer med robuste API‑integrasjoner, ETL/ELT og arbeidsflyt.</p>
+      </div>
+      <div class="card">
+        <h3>Forvaltning & support</h3>
+        <p>Kontinuerlig forbedring, oppgraderinger, feilretting og brukerstøtte – når du trenger det.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="om-oss">
+  <div class="container">
+    <h2>Om oss</h2>
+    <p class="lead">Vi er et konsulentmiljø med tung erfaring fra ERP og virksomhetskritiske prosesser.</p>
+    <p>Vår tilnærming er enkel: levere raske gevinster, bygge for skalerbarhet og gi teamene dine
+    verktøy som faktisk <em>empower</em> hverdagen. Vi jobber tett med kunder og dokumenterer underveis,
+    slik at løsningene er enkle å forvalte.</p>
+  </div>
+</section>
+
+<section id="kontakt">
+  <div class="container">
+    <h2>Kontakt</h2>
+    <p class="lead">Klar for neste steg? Ta kontakt så setter vi opp et kort innledende møte.</p>
+    <p>E‑post: <a href="mailto:post@erpsolutions.no">post@erpsolutions.no</a><br>
+       Telefon: <a href="tel:+47XXXXXXXX">+47 XX XX XX XX</a></p>
+    <a class="cta-btn" href="mailto:post@erpsolutions.no?subject=Forespørsel%20om%20ERP">Book et møte</a>
+  </div>
+</section>
+<!-- /ERP Solutions sections -->
+
+
+<footer style="text-align:center;margin:48px auto 24px;opacity:.7">
+  © 2025 ERP Solutions
+</footer>
+
+</body>
 </html>
